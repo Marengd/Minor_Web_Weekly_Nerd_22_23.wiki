@@ -12,9 +12,7 @@ Weekly Nerd II, Deanna Bosschert.
 
 ###### Introduction.
 
-Deanna Bosschert is a software engineer and a former student of the Communication and Multimedia Design program at the Amsterdam University of Applied Sciences. 
-
-Currently, she works as a front- end developer at Software Bastards and at the Nationale Postcode Loterij. 
+Deanna Bosschert is a software engineer and a former student of the Communication and Multimedia Design program at the Amsterdam University of Applied Sciences. Currently, she works as a front- end developer at Software Bastards and at the Nationale Postcode Loterij. 
 
 Her experiences transitioning from academic life to the industry and working on real- world projects have provided her valuable insights into improving collaboration between designers and developers at the Amsterdam University of Applied Sciences.
 
@@ -29,9 +27,7 @@ Her experiences transitioning from academic life to the industry and working on 
 ### About The Transition from Academia to Industry.
 
 ###### Description.
-In her lecture, Deanna emphasized the differences between working in academia and the industry. 
-
-While school focuses on perfecting work, the industry prioritizes the delivery of the product. The presence of numerous ad-hoc tasks in real-world projects necessitates developing soft skills for effective collaboration. 
+In her lecture, Deanna emphasized the differences between working in academia and the industry. While school focuses on perfecting work, the industry prioritizes the delivery of the product. The presence of numerous ad-hoc tasks in real-world projects necessitates developing soft skills for effective collaboration. 
 
 Moreover, graduates have an advantage due to their recent knowledge and skills acquired during their academic years.
 
