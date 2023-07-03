@@ -10,6 +10,8 @@
 
 [Article I &nbsp;&nbsp;&nbsp;&nbsp; Title]() <br>
 
+<br>
+
 ## Blok II
 [Weekly Nerd III &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
 [Weekly Nerd IV &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
@@ -19,6 +21,8 @@
 
 [Article II &nbsp;&nbsp;&nbsp;&nbsp; Title]() <br>
 
+<br>
+
 ## Blok III
 [Weekly Nerd VI &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
 [Weekly Nerd VII &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
@@ -27,6 +31,8 @@
 <br>
 
 [Article III &nbsp;&nbsp;&nbsp;&nbsp; Title]() <br>
+
+<br>
 
 ## Blok IV
 [Weekly Nerd IX &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
