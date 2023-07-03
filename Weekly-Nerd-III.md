@@ -12,9 +12,9 @@ Weekly Nerd III, Chazz Mannering.
 
 ###### Introduction.
 
-Chazz Mannering is a 26 year old student pursuing a degree in Communication and Multimedia Design at the Amsterdam University of Applied Sciences.Alongside his studies, Chazz has a fervor for drumming, gaming, anime, and coding. Currently, he is gaining valuable experience through an internship at Clever Franke, a prestigious data- driven Design & Technology Consultancy. Chazz's educational journey began with pre- university education Havo and was followed by a one- year course in ICT, which ultimately led him to CMD. 
+Chazz Mannering is a 26 year old student pursuing a degree in Communication and Multimedia Design at the Amsterdam University of Applied Sciences. Alongside his studies, Chazz has a fervor for drumming, gaming, anime, and coding. Currently, he is gaining valuable experience through an internship at Clever Franke, a prestigious data- driven Design & Technology Consultancy. 
 
-In addition to his academic pursuits, Chazz has also worked as a Frontend Developer, showcasing his dedication to continuous learning and professional growth.
+Chazz's educational journey began with pre- university education Havo and was followed by a one- year course in ICT, which ultimately led him to CMD. In addition to his academic pursuits, Chazz has also worked as a Frontend Developer, showcasing his dedication to continuous learning and professional growth.
 
 <br>
 <br>
