@@ -12,9 +12,11 @@ Weekly Nerd III, Chazz Mannering.
 
 ###### Introduction.
 
-Chazz Mannering is a 26 year old student pursuing a degree in Communication and Multimedia Design at the Amsterdam University of Applied Sciences. Alongside his studies, Chazz has a fervor for drumming, gaming, anime, and coding. Currently, he is gaining valuable experience through an internship at Clever Franke, a prestigious data- driven Design & Technology Consultancy. 
+Chazz Mannering is a 26 year old student pursuing a degree in Communication and Multimedia Design at the Amsterdam University of Applied Sciences. 
 
-Chazz's educational journey began with pre- university education Havo and was followed by a one- year course in ICT, which ultimately led him to CMD. In addition to his academic pursuits, Chazz has also worked as a Frontend Developer, showcasing his dedication to continuous learning and professional growth.
+Alongside his studies, Chazz has a fervor for drumming, gaming, anime, and coding. Currently, he is gaining valuable experience through an internship at Clever Franke, a prestigious data- driven Design & Technology Consultancy. Chazz's educational journey began with pre- university education Havo and was followed by a one- year course in ICT, which ultimately led him to CMD. 
+
+In addition to his academic pursuits, Chazz has also worked as a Frontend Developer, showcasing his dedication to continuous learning and professional growth.
 
 <br>
 <br>
@@ -29,7 +31,9 @@ Chazz's educational journey began with pre- university education Havo and was fo
 <br>
 
 ###### Description.
-Chazz's internship at Clever Franke has been instrumental in his professional growth. During his tenure, he contributed to several projects including the creation of a Corona Dashboard, working on data visualization and data-driven experiences. He actively collaborated with a team of 40 professionals from various disciplines, including data analysts, frontend developers, designers, and UX specialists. He explored the potential of Augmented Reality (AR) on the web, conducting extensive tests on Web AR and React Native AR.
+Chazz's internship at Clever Franke has been instrumental in his professional growth. During his tenure, he contributed to several projects including the creation of a Corona Dashboard, working on data visualization and data-driven experiences. He actively collaborated with a team of 40 professionals from various disciplines, including data analysts, frontend developers, designers, and UX specialists. 
+
+He explored the potential of Augmented Reality on the web, conducting extensive tests on Web AR.
 
 Moreover, graduates have an advantage due to their recent knowledge and skills acquired during their academic years.
 
