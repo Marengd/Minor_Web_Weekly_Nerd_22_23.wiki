@@ -1,12 +1,12 @@
 <br>
 
-# Weekly Nerd I, Featuring Susan Lau.
+### Weekly Nerd I, Featuring Susan Lau.
 Weekly Nerd I, Susan Lau.
 
 <br>
 <br>
 
-## Introducing, Weekly Nerd I. Susan Lau.
+### Introducing, Weekly Nerd I. Susan Lau.
 
 <br>
 
@@ -19,7 +19,7 @@ Her expertise lies in managing data and backend operations, facilitating dynamic
 <br>
 <br>
 
-## About Susan Lau, Her Weekly Nerd.
+### About Susan Lau, Her Weekly Nerd.
 
 <br>
 
