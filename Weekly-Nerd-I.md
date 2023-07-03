@@ -15,22 +15,32 @@ Korte beschrijving.
 - Punt 3
 
 <br>
+<br>
 
-<h2> Weekly Nerd 1, Quote </h2>
-
-<h6>EN</h6>
-<p>The quote that stood out for me during the Weekly Nerd.</p>
-
-<blockquote>
-" Don't try to re- invent, but tweak. To your own needs. "
-</blockquote>
+###### Categorie 2.
+Korte beschrijving.
 
 <br>
 
-<h6>NL</h6>
-<p>De quote die er voor mij tussenuit sprong tijdens de Weekly Nerd.</p>
+- Punt 1
+- Punt 2
+- Punt 3
+
+<br>
+
+<h2> Aansluitende quote. </h2>
+
+<br>
+
+###### Subtitle.
+Een quote, aansluitend op deze 'Weekly Nerd'.
+
+<br>
+<br>
 
 <blockquote>
-" Probeer niet opnieuw uit te vinden, maar pas aan. Naar je eigen behoeften. "
+" Bijpassende quote. "
 </blockquote>
+
+<br>
 
