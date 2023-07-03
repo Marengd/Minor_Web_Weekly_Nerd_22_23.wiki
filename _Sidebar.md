@@ -2,8 +2,17 @@
 
 
 ## Blok I
-[Weekly Nerd I &nbsp;&nbsp;&nbsp;&nbsp; Susan Lau]() <br>
+
+###### Weekly Nerds.
+
+[Weekly Nerd I  &nbsp;&nbsp;&nbsp;&nbsp; Susan Lau]() <br>
 [Weekly Nerd II &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
+
+
+###### Articles.
+[Article I &nbsp;&nbsp;&nbsp;&nbsp; Title]() <br>
+
+<br>
 
 ## Blok II
 [Weekly Nerd III &nbsp;&nbsp;&nbsp;&nbsp; Naam]() <br>
