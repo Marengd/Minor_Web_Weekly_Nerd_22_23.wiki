@@ -82,7 +82,7 @@ Refine and improve your website continually, seeking improvement opportunities a
 
 ###### Quote.
 ### A Noteworthy quote.
-An insightful quote based on Susan Lau's Weekly Nerd. 
+An insightful quote based on Aaron Gustafson's Weekly Nerd. 
 
 <br>
 <br>
