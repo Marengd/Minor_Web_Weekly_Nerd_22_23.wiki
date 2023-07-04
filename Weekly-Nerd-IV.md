@@ -91,9 +91,7 @@ An insightful quote based on Cyd Stumpel's Weekly Nerd.
 <br>
 
 <blockquote>
-"Accessible, creative development is not just a niche aspect of web design but an essential component of it. 
-
-By avoiding common mistakes, prioritizing native functionality, and always keeping accessibility at the forefront, we can create websites that cater to all users, regardless of their abilities."
+"Accessible, creative development is not "just" a niché aspect of web design but an éssential component of it."
 </blockquote>
 
 <br>
