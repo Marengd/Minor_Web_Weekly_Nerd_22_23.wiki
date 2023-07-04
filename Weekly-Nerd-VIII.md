@@ -9,9 +9,9 @@
 <br>
 
 ###### Introduction.
-Level30Wizards is a creative digital studio where the exploration of 3D experiences on the web is a significant focus. 
+Merlin Studio is a creative digital studio where the exploration of 3D experiences on the web is a significant focus. 
 
-Servin, a lead front-end developer at Level30Wizards, plays a crucial role in this journey by sharing his expertise and insights on the use of technologies such as WebGL, Three.js, and more.
+Servin, co- founder of Merlin Studio, plays a crucial role in this journey by sharing his expertise and insights on the use of technologies such as WebGL, Three.js, and more.
 
 <br>
 <br>
