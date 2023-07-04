@@ -1,8 +1,7 @@
-<br>
-
-### Weekly Nerd II, Featuring Deanna Bosschert.
+# Weekly Nerd II, Featuring Deanna Bosschert.
 Weekly Nerd II, Deanna Bosschert.
 
+<br>
 <br>
 <br>
 
@@ -16,6 +15,7 @@ Deanna Bosschert is a software engineer and a former student of the Communicatio
 
 Her experiences transitioning from academic life to the industry and working on real- world projects have provided her valuable insights into improving collaboration between designers and developers at the Amsterdam University of Applied Sciences.
 
+<br>
 <br>
 <br>
 
@@ -44,6 +44,7 @@ Moreover, graduates have an advantage due to their recent knowledge and skills a
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About Handoff Process and Challenges.
@@ -61,6 +62,7 @@ However, the handoff process between designers and developers can be improved, w
 - A design acceptance test is conducted, involving marketeers and designers to validate the design flows.
 - Challenges include unclear explanations of component functionality, non-standardized formats, insufficient file types, and incorrectly cropped images.
 
+<br>
 <br>
 <br>
 
@@ -82,6 +84,7 @@ Moreover, regular meetings with relevant teams should be scheduled to align expe
 
 <br>
 <br>
+<br>
 
 ###### Quote.
 ### A Noteworthy quote.
@@ -93,6 +96,10 @@ An insightful quote based on Deanna Bosschert's Weekly Nerd.
 <blockquote>
 "One of the things that makes us so valuable after we have graduated is that CMD keeps us up to date with the latest developments in our profession."
 </blockquote>
+
+<br>
+<br>
+<br>
 
 
 
