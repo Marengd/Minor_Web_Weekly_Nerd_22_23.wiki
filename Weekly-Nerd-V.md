@@ -36,6 +36,7 @@ Aaron Gustafson's talk revolved around the cruciality of creating websites that 
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About Steps For Effective Web Development.
