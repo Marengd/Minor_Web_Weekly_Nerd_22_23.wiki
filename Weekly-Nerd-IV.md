@@ -1,8 +1,7 @@
-<br>
-
-### Weekly Nerd IV, Featuring Cyd Stumpel.
+# Weekly Nerd IV, Featuring Cyd Stumpel.
 Weekly Nerd IV, Cyd Stumpel.
 
+<br>
 <br>
 <br>
 
@@ -18,6 +17,7 @@ Initially aspiring to design, Cyd honed her JavaScript skills and shifted her fo
 
 She draws inspiration from notable developers like Aristide Benoist and Luis Henrique Bizarro.
 
+<br>
 <br>
 <br>
 
@@ -44,6 +44,7 @@ Cyd emphasized the importance of website accessibility, outlining several common
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About The Accessibility Gap in Creative Websites.
@@ -59,6 +60,7 @@ Cyd delved into the paradox of many award winning websites failing to meet acces
 - Jury members of web design awards sometimes struggle with evaluating accessibility.
 - Disabling native scrolling and replacing it with smooth scroll libraries disrupts user interaction, indicating a need for more user-friendly alternatives like Lenis.
 
+<br>
 <br>
 <br>
 
@@ -86,12 +88,17 @@ An insightful quote based on Cyd Stumpel's Weekly Nerd.
 
 <br>
 <br>
+<br>
 
 <blockquote>
 "Accessible, creative development is not just a niche aspect of web design but an essential component of it. 
 
 By avoiding common mistakes, prioritizing native functionality, and always keeping accessibility at the forefront, we can create websites that cater to all users, regardless of their abilities."
 </blockquote>
+
+<br>
+<br>
+<br>
 
 
 
