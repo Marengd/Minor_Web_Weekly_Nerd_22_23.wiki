@@ -58,7 +58,17 @@ The design of 'Foreign Nature' is based on the principles of fractals and self-s
 
 ###### Paragraph.
 ### Reflection.
-For me, 'Foreign Nature' was the installation where I sat the longest, enjoyed the most, looked at the longest, and the installation that stayed with me the longest. When I walked into this space, the first thing I thought was "What am I looking at", and then "Dr. Strange" came to mind. I was extremely impressed by this installation. The idea of applying these kinds of effects to, for example, the web, is fascinating. I see this not only achieved with HTML and pure CSS, but I see a similar effect reaching its full potential in combination with a 3D library like Three.js. It would be amazing to be able to perform a "spell" in an interface, and you end up in a kaleidoscope in 3D on your screen, where the image continues to move until you leave this dimension.
+For me, 'Foreign Nature' was the installation where I sat the longest, enjoyed the most, looked at the longest, and the installation that stayed with me the longest. When I walked into this space, the first thing I thought was "What am I looking at", and then "Dr. Strange" came to mind. I was extremely impressed by this installation. The idea of applying these kinds of effects to, for example, the web, is fascinating. 
+
+<br>
+
+```
+https://www.youtube.com/watch?v=BA5-hpn6LvA&ab_channel=BestScene
+```
+
+<br>
+
+I see this not only achieved with HTML and pure CSS, but I see a similar effect reaching its full potential in combination with a 3D library like Three.js. It would be amazing to be able to perform a "spell" in an interface, and you end up in a kaleidoscope in 3D on your screen, where the image continues to move until you leave this dimension.
 
 <br>
 <br>
