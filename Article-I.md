@@ -213,7 +213,9 @@ Provides a scrolling container that can host multiple components and views. It i
 
 ###### Paragraph.
 ### The Relationship Between Semantic HTML and Core Components.
-The concept of semantics in HTML and the use of core components in React Native share a common philosophy: using elements as they are intended to be used. Just as semantic HTML elements provide inherent functionalities and meanings, React Native's core components come with their own set of properties and behaviors. This allows developers to build more robust and meaningful interfaces without having to construct everything from scratch or rely heavily on generic containers like `<div>` in HTML or `<View>` in React Native.
+The concept of semantics in HTML and the use of core components in React Native share a common philosophy: using elements as they are intended to be used. Just as semantic HTML elements provide inherent functionalities and meanings, React Native's core components come with their own set of properties and behaviors. 
+
+This allows developers to build more robust and meaningful interfaces without having to construct everything from scratch or rely heavily on generic containers like `<div>` in HTML or `<View>` in React Native.
 
 In conclusion, while React Native does not have "semantic elements" in the same way HTML does, the philosophy of using elements for their intended purpose is very much present in the form of core components. This shared philosophy underscores the importance of semantics in both web and mobile application development.
 
