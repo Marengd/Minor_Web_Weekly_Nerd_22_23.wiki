@@ -19,7 +19,7 @@
 
 <br>
 
-[Article II &nbsp;&nbsp;&nbsp;&nbsp; Prototyping, Code Vs Tools](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-II) <br>
+[Article II &nbsp;&nbsp;&nbsp;&nbsp; Prototyping](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-II) <br>
 
 <br>
 
@@ -39,6 +39,6 @@
 
 <br>
 
-[Article IV &nbsp;&nbsp;&nbsp;&nbsp; The Strength Of CSS](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-IV) <br>
+[Article IV &nbsp;&nbsp;&nbsp;&nbsp; CSS](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-IV) <br>
 
 
