@@ -1,5 +1,4 @@
 # Weekly Nerd II, Featuring Deanna Bosschert.
-Weekly Nerd II, Deanna Bosschert.
 
 <br>
 <br>
