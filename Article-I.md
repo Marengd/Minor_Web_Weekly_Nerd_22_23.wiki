@@ -205,6 +205,74 @@ Provides a scrolling container that can host multiple components and views. It i
 </ScrollView>
 ```
 
+###### Core Component 6.
+#### Button Component.
+A basic button component for handling touches that should render nicely on any platform.
+
+<br>
+
+``` JS
+<Button
+    onPress={() => {
+        alert('Button Pressed!');
+    }}
+    title="Press Me"
+/>
+```
+
+<br>
+<br>
+
+###### Core Component 7.
+#### Switch Component.
+Renders a boolean input. This is a controlled component that requires an onValueChange callback that updates the value prop in order for the component to reflect user actions.
+
+<br>
+
+``` JS
+<Switch
+    onValueChange={toggleSwitch}
+    value={isEnabled}
+/>
+```
+
+<br>
+<br>
+
+###### Core Component 8.
+#### FlatList Component.
+A component for rendering performant scrollable lists. It works well for long lists of data where the number of items might change over time.
+
+<br>
+
+``` JS
+<FlatList
+    data={[{key: 'Item 1'}, {key: 'Item 2'}, {key: 'Item 3'}]}
+    renderItem={({item}) => <Text>{item.key}</Text>}
+/>
+
+```
+
+<br>
+<br>
+
+###### Core Component 9.
+#### SectionList Component.
+Like FlatList, but for sectioned lists. It renders a list of sections with headers.
+
+<br>
+
+``` JS
+<SectionList
+    sections={[
+        {title: 'Title 1', data: ['Item 1', 'Item 2']},
+        {title: 'Title 2', data: ['Item 3', 'Item 4']},
+    ]}
+    renderItem={({item}) => <Text>{item}</Text>}
+    renderSectionHeader={({section}) => <Text>{section.title}</Text>}
+/>
+```
+
 <br>
 <br>
 <br>
