@@ -33,7 +33,7 @@ The artwork we chose to analyze is 'Foreign Nature' by Julius Horsthuis. This in
 <br>
 
 <video width="320" height="240" controls>
-  <source src="https://github.com/username/repo/blob/branch/folder/video.mp4" type="video/mp4">
+  <source src="" type="video/mp4">
 </video>
 
 <br>
