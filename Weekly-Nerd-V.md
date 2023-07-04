@@ -88,7 +88,7 @@ An insightful quote based on Susan Lau's Weekly Nerd.
 <br>
 
 <blockquote>
-"Stop designing for designers, but for users. Designing for someone with one arm benefits people with a temporary injury."
+"Designing for someone with one arm benefits people with a temporary injury."
 </blockquote>
 
 <br>
