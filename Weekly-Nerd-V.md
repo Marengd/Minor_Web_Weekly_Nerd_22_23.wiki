@@ -30,9 +30,9 @@ Aaron Gustafson's talk revolved around the cruciality of creating websites that 
 ###### Key Points.
 ### Important to note.
 
-- Web experience varies due to factors like device class, network conditions (Wi-Fi, hardline, mobile), and the user's unique conditions. Recognizing this variability is fundamental to achieving inclusivity.
+- Web experience varies due to factors like device class, network conditions Wi-Fi, hardline, mobile, and the user's unique conditions. Recognizing this variability is fundamental to achieving inclusivity.
 - Progressive enhancement or graceful degradation is an effective approach for web accessibility. It involves building a robust base of basic functionality and progressively adding enhancements.
-- A well-designed website should remain functional even when certain elements, like JavaScript, are not enabled. This principle is likened to an escalator, which is still usable (as stairs) when not moving.
+- A well- designed website should remain functional even when certain elements, like JavaScript, are not enabled. This principle is likened to an escalator, which is still usable as stairs when not moving.
 
 <br>
 <br>
@@ -88,7 +88,7 @@ An insightful quote based on Susan Lau's Weekly Nerd.
 <br>
 
 <blockquote>
-"Let the data do the work. Structure your HTML once."
+"Stop designing for designers, but for users. Designing for someone with one arm benefits people with a temporary injury."
 </blockquote>
 
 <br>
