@@ -39,6 +39,7 @@ Niels envisions a future where web applications could carry out functionalities 
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### Project Fugu's Potential in Real World Scenarios
