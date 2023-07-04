@@ -39,6 +39,6 @@
 
 <br>
 
-[Article IV &nbsp;&nbsp;&nbsp;&nbsp; The strength of CSS, compared to JavaScript] (https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-IV) <br>
+[Article IV &nbsp;&nbsp;&nbsp;&nbsp; The Strength Of CSS](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-IV) <br>
 
 
