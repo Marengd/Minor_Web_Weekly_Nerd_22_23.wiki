@@ -1,5 +1,3 @@
-<br>
-
 # Weekly Nerd I, Featuring Susan Lau.
 
 <br>
