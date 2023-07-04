@@ -37,6 +37,7 @@ Brian's passion for virtual reality is evident in his hobbies, which include gam
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About Virtual Reality Prototyping and Implementation.
