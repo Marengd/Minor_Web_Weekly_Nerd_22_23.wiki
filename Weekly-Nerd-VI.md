@@ -65,7 +65,7 @@ An insightful quote based on Niels Leenheer's Weekly Nerd.
 <br>
 
 <blockquote>
-"By bridging the gap between web and native applications, developers can create feature rich applications that rival their native counterparts."
+"The controlled environment of web browsers ensures that users maintain control and transparency over their interactions. Project Fugu ushers in a new era of versatile and secure web applications."
 </blockquote>
 
 <br>
