@@ -32,9 +32,8 @@ The artwork we chose to analyze is 'Foreign Nature' by Julius Horsthuis. This in
 
 <br>
 
-<video width="320" height="240" controls>
-  <source src="" type="video/mp4">
-</video>
+![Installation Of Foreign Nature, By Julius Horsthuis](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/blob/main/docs/videos/installation.gif)
+
 
 <br>
 <br>
