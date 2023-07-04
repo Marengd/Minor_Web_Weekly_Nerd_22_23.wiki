@@ -1,5 +1,4 @@
 # Weekly Nerd IV, Featuring Cyd Stumpel.
-Weekly Nerd IV, Cyd Stumpel.
 
 <br>
 <br>
