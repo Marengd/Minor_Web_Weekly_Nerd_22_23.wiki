@@ -29,6 +29,7 @@ This means you can build applications for iOS and Android using a single codebas
 
 <br>
 <br>
+<br>
 
 ###### Paragraph.
 ### What is Semantics In HTML ?
@@ -38,7 +39,9 @@ For instance, `<header>`, `<footer>`, and `<article>` are all examples of semant
 
 <br>
 
-An example of semantic written HTML.
+An example of semantic written HTML.\
+
+<br>
 
 ``` HTML
 <header>
@@ -78,6 +81,8 @@ An example of semantic written HTML.
 <br>
 
 An example of written HTML, which should be written semantic.
+
+<br>
 
 ``` HTML
 <div class="header">
