@@ -24,7 +24,7 @@ Deanne Bosschert further emphasized that if she were to start a firm, she would 
 ### Understanding CSS And JavaScript.
 In the realm of web development, two languages often come to the forefront: CSS and JavaScript. Both are essential tools in the developer's arsenal, each with its unique strengths and weaknesses. This article aims to delve into the importance of mastering CSS, its advantages over JavaScript, and how it's evolving to offer functionalities that were once only possible with JavaScript libraries.
 
-Cascading Style Sheets (CSS) is a stylesheet language used to describe the look and formatting of a document written in HTML. It handles the visual side of web pages, including layout, colors, and fonts. On the other hand, JavaScript is a high-level, interpreted programming language primarily used to enhance web pages with dynamic and interactive features.
+Cascading Style Sheets CSS is a stylesheet language used to describe the look and formatting of a document written in HTML. It handles the visual side of web pages, including layout, colors, and fonts. On the other hand, JavaScript is a high-level, interpreted programming language primarily used to enhance web pages with dynamic and interactive features.
 
 <br>
 <br>
