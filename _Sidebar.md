@@ -26,7 +26,7 @@
 ## Blok III
 [Weekly Nerd VI &nbsp;&nbsp;&nbsp;&nbsp; Niels Leenheer](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Weekly-Nerd-VI) <br>
 [Weekly Nerd VII &nbsp;&nbsp;&nbsp;&nbsp; Hidde de Vries](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Weekly-Nerd-VII) <br>
-[Weekly Nerd VIII &nbsp;&nbsp;&nbsp;&nbsp; Merlin Studio](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Weekly-Nerd-VIII) <br>
+[Weekly Nerd VIII &nbsp;&nbsp;&nbsp;&nbsp; Servin Nissen](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Weekly-Nerd-VIII) <br>
 
 <br>
 
