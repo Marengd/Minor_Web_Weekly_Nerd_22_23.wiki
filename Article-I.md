@@ -39,7 +39,7 @@ For instance, `<header>`, `<footer>`, and `<article>` are all examples of semant
 
 <br>
 
-An example of semantic written HTML.\
+An example of semantic written HTML.
 
 <br>
 
