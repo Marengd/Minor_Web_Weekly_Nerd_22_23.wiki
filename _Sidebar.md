@@ -19,7 +19,7 @@
 
 <br>
 
-[Article II &nbsp;&nbsp;&nbsp;&nbsp; Quick Prototyping, Code Vs Design Tools](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-II) <br>
+[Article II &nbsp;&nbsp;&nbsp;&nbsp; Quick Prototyping, Code Vs Tools](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-II) <br>
 
 <br>
 
