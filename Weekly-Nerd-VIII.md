@@ -39,6 +39,7 @@ WebGL, a JavaScript API, enables rendering of interactive 2D and 3D graphics dir
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About Optimization, Accessibility and Future of Web Graphics.
