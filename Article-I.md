@@ -23,7 +23,7 @@ My research led me to the concept of "core components" in React Native, which I 
 
 ###### Paragraph.
 ### About React Native.
-React Native is a popular open-source framework developed by Facebook for building mobile applications. It allows developers to write code in JavaScript and React, and then render it as native platform-specific code. 
+React Native is a popular open-source framework developed by Facebook for building mobile applications. It allows developers to write code in JavaScript and React, and then render it as native platform specific code. 
 
 This means you can build applications for iOS and Android using a single codebase, significantly reducing development time and effort.
 
@@ -37,6 +37,8 @@ Semantics in HTML refers to the use of HTML tags in a way that reflects the type
 For instance, `<header>`, `<footer>`, and `<article>` are all examples of semantic elements. They not only make the web content more accessible and Search Engine Optimalization Friendly but also make code easier to maintain and read.
 
 <br>
+
+An example of semantic written HTML.
 
 ``` HTML
 <header>
@@ -74,6 +76,8 @@ For instance, `<header>`, `<footer>`, and `<article>` are all examples of semant
 
 <br>
 <br>
+
+An example of written HTML, which should be written semantic.
 
 ``` HTML
 <div class="header">
@@ -120,28 +124,43 @@ In the context of React Native, core components are the building blocks of your 
 Some examples of core components include `<View>`, `<Text>`, and `<Image>`. These components are platform agnostic and automatically render as native platform- specific User Interface elements.
 
 <br>
+<br>
 
-View: The most fundamental component for building a UI. It is a container that supports layout with flexbox, style, some touch handling, and accessibility controls.
+###### Core Component 1.
+#### View Component.
+The most fundamental component for building a UI. It is a container that supports layout with flexbox, style, some touch handling, and accessibility controls.
+
+<br>
 
 ``` JS
-
 <View>
      <Text> Placeholder </Text>
 </View>
-
-
 ```
 
-Text: A component for displaying text. It supports nesting, styling, and touch handling.
+<br>
+<br>
+
+###### Core Component 2.
+#### Text Component.
+A component for displaying text. It supports nesting, styling, and touch handlingcontrols.
+
+<br>
 
 ``` JS
 <Text>
     Hello, World!
 </Text>
-
 ```
 
-Image: A component for displaying images. It supports JPEG, PNG, BMP, GIF, WebP, static images, and SVGs.
+<br>
+<br>
+
+###### Core Component 3.
+#### Image Component.
+A component for displaying images. It supports JPEG, PNG, BMP, GIF, WebP, static images, and SVGs.
+
+<br>
 
 ``` JS
 <Image
@@ -150,17 +169,28 @@ Image: A component for displaying images. It supports JPEG, PNG, BMP, GIF, WebP,
 
 ```
 
-TextInput: A component for inputting text into the app via a keyboard. It has features like auto-correction, auto-capitalization, placeholder text, and different keyboard types, like a numeric keypad.
+<br>
+<br>
+
+###### Core Component 4.
+#### TextInput Component.
+
+A component for inputting text into the app via a keyboard. It has features like auto-correction, auto-capitalization, placeholder text, and different keyboard types, like a numeric keypad.
+
+<br>
 
 ``` JS
-<TextInput
-    onChangeText={text => onChangeText(text)}
-    value={value}
-/>
-
+<TextInput onChangeText={text => onChangeText(text)} value={value}/>
 ```
 
-ScrollView: Provides a scrolling container that can host multiple components and views. It is handy for making vertical scrolls. If you have a long list of more items, you should use FlatList or SectionList instead.
+<br>
+<br>
+
+###### Core Component 5.
+#### ScrollView Component.
+Provides a scrolling container that can host multiple components and views. It is handy for making vertical scrolls. If you have a long list of more items, you should use FlatList or SectionList instead.
+
+<br>
 
 ``` JS
 <ScrollView>
@@ -168,7 +198,6 @@ ScrollView: Provides a scrolling container that can host multiple components and
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
     </Text>
 </ScrollView>
-
 ```
 
 <br>
