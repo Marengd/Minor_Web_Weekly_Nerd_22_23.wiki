@@ -219,6 +219,17 @@ This allows developers to build more robust and meaningful interfaces without ha
 
 In conclusion, while React Native does not have "semantic elements" in the same way HTML does, the philosophy of using elements for their intended purpose is very much present in the form of core components. This shared philosophy underscores the importance of semantics in both web and mobile application development.
 
+<br>
+<br>
+<br>
+<br>
+
+###### Credits.
+### Source Reference.
+React Native. (2023). Core Components and APIs. https://reactnative.dev/docs/components-and-apis
+
+<br>
+<br>
 
 
 
