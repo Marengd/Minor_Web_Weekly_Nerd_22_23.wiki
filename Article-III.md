@@ -32,8 +32,7 @@ The artwork we chose to analyze is 'Foreign Nature' by Julius Horsthuis. This in
 
 <br>
 
-![Installation Of Foreign Nature, By Julius Horsthuis](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/blob/main/docs/videos/installation.gif)
-
+<img src="https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/blob/main/docs/videos/installation.gif" width="100%" alt="Alt Text">
 
 <br>
 <br>
