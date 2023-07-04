@@ -11,7 +11,7 @@
 ###### Introduction.
 Hidde de Vries is a recognized expert in the field of web accessibility and frontend development. He has extensive experience working with various organizations, including Mozilla and W3C, contributing to creating more accessible and user-friendly web experiences. 
 
-His blog, hidde.blog, is a popular resource where he shares insights and guides on diverse topics, including modal elements, Z-index versus top layer techniques, and more.
+His blog, hidde.blog, is a popular resource where he shares insights and guides on diverse topics, including modal elements, Z index versus top layer techniques, and more.
 
 <br>
 <br>
