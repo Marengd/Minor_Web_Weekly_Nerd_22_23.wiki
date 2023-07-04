@@ -1,8 +1,7 @@
-<br>
-
-### Weekly Nerd III, Featuring Chazz Mannering.
+# Weekly Nerd III, Featuring Chazz Mannering.
 Weekly Nerd III, Chazz Mannering.
 
+<br>
 <br>
 <br>
 
@@ -18,6 +17,7 @@ Alongside his studies, Chazz has a fervor for drumming, gaming, anime, and codin
 
 In addition to his academic pursuits, Chazz has also worked as a Frontend Developer, showcasing his dedication to continuous learning and professional growth.
 
+<br>
 <br>
 <br>
 
@@ -48,6 +48,7 @@ Moreover, graduates have an advantage due to their recent knowledge and skills a
 
 <br>
 <br>
+<br>
 
 ###### Category 2
 ### About Insights, He Would Like To Share.
@@ -66,6 +67,7 @@ Chazz shared his learnings and insights from his internship experience. His advi
 
 <br>
 <br>
+<br>
 
 
 ###### Quote.
@@ -79,6 +81,9 @@ An insightful quote based on Chazz Mannering's Weekly Nerd.
 "Always be an eternal student. Remain open to new experiences, seek help when needed, and lean on your colleagues."
 </blockquote>
 
+<br>
+<br>
+<br>
 
 
 
