@@ -139,7 +139,7 @@ The most fundamental component for building a UI. It is a container that support
 
 ``` JS
 <View>
-     <Text> Placeholder </Text>
+     <Text> Example text. </Text>
 </View>
 ```
 
@@ -154,7 +154,7 @@ A component for displaying text. It supports nesting, styling, and touch handlin
 
 ``` JS
 <Text>
-    Hello, World!
+     Example text.
 </Text>
 ```
 
@@ -200,7 +200,7 @@ Provides a scrolling container that can host multiple components and views. It i
 ``` JS
 <ScrollView>
     <Text>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Example text.
     </Text>
 </ScrollView>
 ```
@@ -212,12 +212,7 @@ A basic button component for handling touches that should render nicely on any p
 <br>
 
 ``` JS
-<Button
-    onPress={() => {
-        alert('Button Pressed!');
-    }}
-    title="Press Me"
-/>
+<Button/>
 ```
 
 <br>
@@ -230,10 +225,7 @@ Renders a boolean input. This is a controlled component that requires an onValue
 <br>
 
 ``` JS
-<Switch
-    onValueChange={toggleSwitch}
-    value={isEnabled}
-/>
+<Switch onValueChange={toggleSwitch} value={isEnabled}/>
 ```
 
 <br>
@@ -246,10 +238,7 @@ A component for rendering performant scrollable lists. It works well for long li
 <br>
 
 ``` JS
-<FlatList
-    data={[{key: 'Item 1'}, {key: 'Item 2'}, {key: 'Item 3'}]}
-    renderItem={({item}) => <Text>{item.key}</Text>}
-/>
+<FlatList data={[{key: 'Item 1'}, {key: 'Item 2'}, {key: 'Item 3'}]} renderItem={({item}) => <Text>{item.key}</Text>}/>
 
 ```
 
