@@ -1,5 +1,4 @@
 # Weekly Nerd III, Featuring Chazz Mannering.
-Weekly Nerd III, Chazz Mannering.
 
 <br>
 <br>
