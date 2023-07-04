@@ -8,7 +8,7 @@
 
 <br>
 
-[Article I &nbsp;&nbsp;&nbsp;&nbsp; Exploring "Semantics" in React Native](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-I) <br>
+[Article I &nbsp;&nbsp;&nbsp;&nbsp; Semantics](https://github.com/Marengd/Minor_Web_Weekly_Nerd_22_23/wiki/Article-I) <br>
 
 <br>
 
