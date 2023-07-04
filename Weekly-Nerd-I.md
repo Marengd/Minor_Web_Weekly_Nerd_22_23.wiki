@@ -1,8 +1,8 @@
 <br>
 
-### Weekly Nerd I, Featuring Susan Lau.
-Weekly Nerd I, Susan Lau.
+# Weekly Nerd I, Featuring Susan Lau.
 
+<br>
 <br>
 <br>
 
