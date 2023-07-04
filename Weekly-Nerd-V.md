@@ -71,11 +71,6 @@ Refine and improve your website continually, seeking improvement opportunities a
 - Make your website responsive and accessible across various devices, browsers, and platforms.
 - Reflect on how design elements like layout, color, and typography affect user experience and accessibility.
 
-
-- Sorting and filtering are backend operations that play a significant role in user experience.
-- The Symphony framework and one-dimensional CSS are used in their database.
-- Elasticsearch is a useful tool for advanced search functionalities.
-
 <br>
 <br>
 <br>
