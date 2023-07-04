@@ -16,6 +16,7 @@ Her expertise lies in managing data and backend operations, facilitating dynamic
 
 <br>
 <br>
+<br>
 
 ### About Susan Lau, Her Weekly Nerd.
 
@@ -55,6 +56,7 @@ She also highlighted the importance of the Elasticsearch tool for advanced searc
 - The Symphony framework and one-dimensional CSS are used in their database.
 - Elasticsearch is a useful tool for advanced search functionalities.
 
+<br>
 <br>
 <br>
 
