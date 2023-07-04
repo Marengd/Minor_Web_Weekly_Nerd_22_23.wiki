@@ -294,7 +294,17 @@ In conclusion, while React Native does not have "semantic elements" in the same 
 
 ###### Credits.
 ### Source Reference.
-React Native. (2023). Core Components and APIs. https://reactnative.dev/docs/components-and-apis
+
+<details> 
+<summary> Bron 1 </summary>
+
+<br>
+
+- React Native. (2023). Core Components and APIs. https://reactnative.dev/docs/components-and-apis
+
+<br>
+
+</details>
 
 <br>
 <br>
