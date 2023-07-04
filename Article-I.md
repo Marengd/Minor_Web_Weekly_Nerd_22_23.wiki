@@ -73,6 +73,7 @@ For instance, `<header>`, `<footer>`, and `<article>` are all examples of semant
 ```
 
 <br>
+<br>
 
 ``` HTML
 <div class="header">
@@ -111,5 +112,78 @@ For instance, `<header>`, `<footer>`, and `<article>` are all examples of semant
 <br>
 <br>
 <br>
+
+###### Paragraph.
+### Semantics, As Core Components In React Native ?
+In the context of React Native, core components are the building blocks of your application's user interface. They are pre- built elements that you can use to construct your app's UI, similar to how you'd use HTML tags to build a webpage.
+
+Some examples of core components include `<View>`, `<Text>`, and `<Image>`. These components are platform agnostic and automatically render as native platform- specific User Interface elements.
+
+<br>
+
+View: The most fundamental component for building a UI. It is a container that supports layout with flexbox, style, some touch handling, and accessibility controls.
+
+``` JS
+
+<View>
+     <Text> Placeholder </Text>
+</View>
+
+
+```
+
+Text: A component for displaying text. It supports nesting, styling, and touch handling.
+
+``` JS
+<Text>
+    Hello, World!
+</Text>
+
+```
+
+Image: A component for displaying images. It supports JPEG, PNG, BMP, GIF, WebP, static images, and SVGs.
+
+``` JS
+<Image
+    source={{uri: 'https://path/to/your/image.jpg'}}
+/>
+
+```
+
+TextInput: A component for inputting text into the app via a keyboard. It has features like auto-correction, auto-capitalization, placeholder text, and different keyboard types, like a numeric keypad.
+
+``` JS
+<TextInput
+    onChangeText={text => onChangeText(text)}
+    value={value}
+/>
+
+```
+
+ScrollView: Provides a scrolling container that can host multiple components and views. It is handy for making vertical scrolls. If you have a long list of more items, you should use FlatList or SectionList instead.
+
+``` JS
+<ScrollView>
+    <Text>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    </Text>
+</ScrollView>
+
+```
+
+<br>
+<br>
+<br>
+<br>
+
+
+###### Paragraph.
+### The Relationship Between Semantic HTML and Core Components.
+The concept of semantics in HTML and the use of core components in React Native share a common philosophy: using elements as they are intended to be used. Just as semantic HTML elements provide inherent functionalities and meanings, React Native's core components come with their own set of properties and behaviors. This allows developers to build more robust and meaningful interfaces without having to construct everything from scratch or rely heavily on generic containers like `<div>` in HTML or `<View>` in React Native.
+
+In conclusion, while React Native does not have "semantic elements" in the same way HTML does, the philosophy of using elements for their intended purpose is very much present in the form of core components. This shared philosophy underscores the importance of semantics in both web and mobile application development.
+
+
+
 
 
